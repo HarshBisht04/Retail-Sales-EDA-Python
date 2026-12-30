@@ -96,8 +96,3 @@ jupyter notebook
 
 This project demonstrates the use of Python for data cleaning, exploratory data analysis, and visualization. It helped identify customer purchasing patterns and important sales trends that can support data-driven business decisions.
 
-## Author
-
-**Harsh Singh Bisht**
-
-GitHub: https://github.com/HarshBisht04
